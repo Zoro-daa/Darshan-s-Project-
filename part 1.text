@@ -1,0 +1,4 @@
+Using Chocolatey
+Install Chocolatey if you don't already have it, then run:
+choco install git
+Note: The git package in Chocolatey is not maintained by the Git for Windows project and might deviate from the latest official version.
